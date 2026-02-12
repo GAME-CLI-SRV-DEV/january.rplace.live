@@ -25,9 +25,9 @@ This project is licensed under the GNU LGPL v3, out of goodwill we request forks
 not run commercially (That is, they should not generate more than the cost of server upkeep).
 
 ### For example,
-- My app (`fork-of-a-place.tk`) connecting to `wss://server.rplace.live:443` [✅ Cool, non-commercially]
+- My app (`netgames.approximasterstudios2004.ddnsgeek.com`) connecting to `wss://server.rplace.live:443` [✅ Cool, non-commercially]
 - Making `https://rplace.live` connect to `wss://fork-of-a-place.tk` (via devtools, for example) [✅ Cool, non-commercially]
-- My app (`fork-of-a-place.tk`) connecting to `wss://fork-of-a-place.tk` [❌ Not cool: Uses both different app and different server]
+- My app (`fork-of-a-place.tk`) connecting to `wss://fork-of-a-place.tk` [❌ Not cool: Uses both different app and different server(FALLBACK)]
 
 ### Testing:
  - Use `bun install` to install all required TS server dependencies
