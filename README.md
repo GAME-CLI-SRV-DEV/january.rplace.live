@@ -1,7 +1,8 @@
-# rplace.live - An open source faithful recreation of r/place (used for testing January 1st)
+# rplace.live 2 - An open source fork of rplace.live
 
-This site aims to be as similar to the april fools r/place event, where users were given a 2000x2000px canvas, allowing anyone to place a single pixel on it at a time. 
+This site aims to be as similar to the april fools r/place event, where users were given a 1000x1000px canvas, allowing anyone to place a single pixel on it at a time. 
 
+the unfortunate news is that rplace.live is no longer support custom canvas. this is a preservation.
 "Alone you can create something, but together, you can create something bigger" (or something like that)
 
 **Site link: https://rplace.live/**
